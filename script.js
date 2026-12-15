@@ -2,6 +2,13 @@ const menuToggle = document.querySelector(".menu-toggle");
 const primaryNav = document.querySelector("#primary-nav");
 const bookingForm = document.querySelector("#booking-form");
 const formStatus = document.querySelector("#form-status");
+const focusOptions = document.querySelectorAll(".focus-option");
+const focusRecommendation = document.querySelector("#focus-recommendation");
+const focusSubmit = document.querySelector("#focus-submit");
+const interestSelect = document.querySelector("#interest");
+const messageInput = document.querySelector("#message");
+
+let selectedFocus;
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
@@ -19,6 +26,38 @@ primaryNav.querySelectorAll("a").forEach((link) => {
     primaryNav.classList.remove("is-open");
   });
 });
+
+focusOptions.forEach((option) => {
+  option.addEventListener("click", () => {
+    focusOptions.forEach((item) => item.setAttribute("aria-pressed", String(item === option)));
+    selectedFocus = option;
+    focusRecommendation.textContent = `${option.dataset.message} Coach Deepum can help you start with a personal ${option.dataset.interest.toLowerCase()} plan.`;
+    focusSubmit.disabled = false;
+  });
+});
+
+focusSubmit.addEventListener("click", () => {
+  if (!selectedFocus) return;
+  interestSelect.value = selectedFocus.dataset.interest;
+  messageInput.value = selectedFocus.dataset.message;
+  document.querySelector("#book").scrollIntoView({ behavior: "smooth" });
+  document.querySelector("#name").focus({ preventScroll: true });
+});
+
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll(".program-card, .coach-content, .event-row, .community-content").forEach((element) => {
+    element.classList.add("reveal");
+    revealObserver.observe(element);
+  });
+}
 
 bookingForm.addEventListener("submit", (event) => {
   event.preventDefault();
