@@ -7,6 +7,8 @@ const focusRecommendation = document.querySelector("#focus-recommendation");
 const focusSubmit = document.querySelector("#focus-submit");
 const interestSelect = document.querySelector("#interest");
 const messageInput = document.querySelector("#message");
+const galleryFilters = document.querySelectorAll(".gallery-filter");
+const galleryCards = document.querySelectorAll(".gallery-card");
 
 let selectedFocus;
 
@@ -44,6 +46,20 @@ focusSubmit.addEventListener("click", () => {
   document.querySelector("#name").focus({ preventScroll: true });
 });
 
+galleryFilters.forEach((filter) => {
+  filter.addEventListener("click", () => {
+    const type = filter.dataset.galleryFilter;
+    galleryFilters.forEach((item) => {
+      const isSelected = item === filter;
+      item.classList.toggle("is-active", isSelected);
+      item.setAttribute("aria-pressed", String(isSelected));
+    });
+    galleryCards.forEach((card) => {
+      card.hidden = type !== "all" && card.dataset.mediaType !== type;
+    });
+  });
+});
+
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
@@ -53,7 +69,7 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
     });
   }, { threshold: 0.12 });
 
-  document.querySelectorAll(".program-card, .coach-content, .event-row, .community-content").forEach((element) => {
+  document.querySelectorAll(".program-card, .gallery-card, .coach-content, .event-row, .community-content").forEach((element) => {
     element.classList.add("reveal");
     revealObserver.observe(element);
   });
