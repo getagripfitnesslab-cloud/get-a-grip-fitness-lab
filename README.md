@@ -1,2 +1,13 @@
-# get-a-grip-fitness-lab
-Website for Get A Grip | Fitness Lab, featuring fitness programs, events, and class bookings.
+# Get A Grip | Fitness Lab
+
+A responsive landing page for Get A Grip | Fitness Lab, featuring its training programs, community approach, event announcements, and a booking enquiry form.
+
+## Run locally
+
+Open `index.html` in a browser. The layout, typography, and backgrounds are self-contained and do not require external assets.
+
+## Booking enquiries
+
+The booking form validates the visitor's details and opens a prefilled email to `getagripfitnesslab@gmail.com`. Visitors must send the message from their email app. For direct online submissions or confirmed reservations, connect a booking service or server-side form endpoint.
+
+Event cards intentionally say “Coming soon” until the gym provides confirmed dates and availability.
