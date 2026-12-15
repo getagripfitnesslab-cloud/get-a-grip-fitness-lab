@@ -1,10 +1,10 @@
 # Get A Grip | Fitness Lab
 
-A responsive landing page for Get A Grip | Fitness Lab, featuring its training programs, community approach, event announcements, and a booking enquiry form.
+A responsive landing page for Get A Grip | Fitness Lab, featuring its training programs, coach profile, community approach, event announcements, social links, and a booking enquiry form. The logo is included as a local SVG asset.
 
 ## Run locally
 
-Open `index.html` in a browser. The layout, typography, and backgrounds are self-contained and do not require external assets.
+Open `index.html` in a browser. The layout, typography, and backgrounds are self-contained; the logo is served locally from `logo.svg`.
 
 ## Booking enquiries
 

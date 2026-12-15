@@ -22,7 +22,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .site-header { position: absolute; z-index: 10; top: 0; left: 0; display: flex; width: 100%; height: 88px; align-items: center; justify-content: space-between; padding: 0 7.2%; color: white; border-bottom: 1px solid rgb(255 255 255 / 14%); }
 .brand { display: inline-flex; align-items: center; gap: 11px; }
-.brand-mark { width: 47px; height: 47px; color: white; }
+.brand-mark { width: 47px; height: 47px; object-fit: contain; }
 .brand-name { display: flex; flex-direction: column; font: 800 17px/.88 var(--display); letter-spacing: .07em; }
 .brand-name span { margin-top: 5px; font: 600 9px/1 var(--body); letter-spacing: .27em; }
 .primary-nav { display: flex; align-items: center; gap: clamp(24px, 3.2vw, 52px); font-size: 12px; font-weight: 600; letter-spacing: .035em; }
@@ -88,6 +88,18 @@ h1, h2, h3, p { margin-top: 0; }
 .program-copy h3 { margin: 0 0 20px; font: 700 37px/.86 var(--display); }
 .card-link { display: inline-block; padding-bottom: 6px; border-bottom: 1px solid rgb(255 255 255 / 48%); font-size: 9px; font-weight: 600; }
 .card-link span { margin-left: 8px; color: var(--orange-light); }
+
+.coach { display: grid; grid-template-columns: minmax(280px, .82fr) 1.18fr; gap: clamp(45px, 8vw, 120px); align-items: center; padding: 105px 12.8%; background: #e8e3d9; }
+.coach-identity { display: flex; min-height: 390px; flex-direction: column; align-items: center; justify-content: center; gap: 25px; padding: 40px; background: radial-gradient(circle at center, #292733, #121321 72%); color: #d3cec5; }
+.coach-logo { width: min(100%, 350px); }
+.coach-identity p { margin: 0; font-size: 8px; font-weight: 700; letter-spacing: .2em; }
+.coach-content .eyebrow { margin-bottom: 17px; }
+.coach-content h2 { margin: 0; font: 800 clamp(52px, 6vw, 78px)/.86 var(--display); letter-spacing: -.02em; }
+.coach-content h2 span { color: var(--orange); }
+.coach-content > p:not(.eyebrow) { margin: 21px 0 0; color: #69635c; font-size: 12px; line-height: 1.9; }
+.coach-promise { margin: 25px 0; padding: 16px 19px; border-left: 2px solid var(--orange); background: rgb(255 255 255 / 45%); }
+.coach-promise > span { color: var(--orange); font-size: 9px; font-weight: 800; letter-spacing: .12em; }
+.coach-promise p { margin: 8px 0 0; color: #58534d; font-size: 11px; line-height: 1.8; }
 
 .community { position: relative; display: grid; min-height: 565px; grid-template-columns: 1fr 1fr; overflow: hidden; background: var(--dark); color: white; }
 .community-photo { position: relative; min-height: 565px; overflow: hidden; background: radial-gradient(ellipse at 46% 41%, rgb(244 81 30 / 42%), transparent 21%), radial-gradient(ellipse at 51% 49%, #55504a 0%, #34312d 35%, #222 72%); }
@@ -156,6 +168,10 @@ h1, h2, h3, p { margin-top: 0; }
 .site-footer > p, .footer-copy { margin: 0; color: #95918c; font-size: 8px; font-weight: 600; letter-spacing: .13em; }
 .footer-email { color: #ddd9d2; font-size: 10px; }
 .footer-email:hover { color: var(--orange-light); }
+.footer-socials { display: flex; flex-direction: column; gap: 6px; }
+.footer-socials a { color: #ddd9d2; font-size: 9px; }
+.footer-socials a span { margin-left: 5px; color: #95918c; }
+.footer-socials a:hover { color: var(--orange-light); }
 
 @media (min-width: 1500px) {
   .hero-content { margin-left: max(12.8%, calc((100% - 1120px) / 2)); }
@@ -168,6 +184,8 @@ h1, h2, h3, p { margin-top: 0; }
   .program-grid { grid-template-columns: repeat(2, 1fr); }
   .program-card { min-height: 400px; }
   .community-content { padding-right: 45px; padding-left: 50px; }
+  .coach { gap: 40px; padding-right: 8%; padding-left: 8%; }
+  .coach-identity { min-height: 330px; padding: 28px; }
   .booking-content { gap: 50px; }
   .site-footer { padding-right: 5%; padding-left: 5%; }
 }
@@ -214,6 +232,10 @@ h1, h2, h3, p { margin-top: 0; }
   .program-copy > p { font-size: 7px; }
   .card-link { font-size: 8px; }
   .community { grid-template-columns: 1fr; }
+  .coach { grid-template-columns: 1fr; gap: 36px; padding: 75px 25px; }
+  .coach-identity { min-height: 270px; }
+  .coach-logo { width: min(70%, 280px); }
+  .coach-content h2 { font-size: clamp(50px, 12vw, 74px); }
   .community-photo { min-height: 310px; }
   .community-content { padding: 54px 25px 75px; }
   .community h2 { font-size: clamp(65px, 15vw, 82px); }

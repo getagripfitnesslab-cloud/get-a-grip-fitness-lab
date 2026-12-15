@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#141414">
     <meta name="description" content="Train your way at Get A Grip | Fitness Lab. Explore hybrid training, personal coaching, outdoor bootcamps, nutrition guidance, and community events.">
     <title>Get A Grip | Fitness Lab — Find Your Strong</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
@@ -14,12 +14,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Get A Grip Fitness Lab home">
-        <svg class="brand-mark" viewBox="0 0 56 56" aria-hidden="true">
-          <circle cx="28" cy="28" r="25" fill="#f4511e"/>
-          <circle cx="28" cy="28" r="21.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
-          <path d="M11 28h7m20 0h7M18 25v6m20-6v6M21 21h14v14H21z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M23 27h10m-5-5v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-        </svg>
+        <img class="brand-mark" src="logo.svg" alt="">
         <span class="brand-name">GET A GRIP <span>FITNESS LAB</span></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
@@ -27,6 +22,7 @@
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
         <a href="#training">Training</a>
+        <a href="#coach">Meet your coach</a>
         <a href="#community">Our approach</a>
         <a href="#events">Events</a>
         <a class="nav-cta" href="#book">Book a session <span aria-hidden="true">↗</span></a>
@@ -102,6 +98,24 @@
               <a href="#community" class="card-link">Discover our approach <span aria-hidden="true">↗</span></a>
             </div>
           </article>
+        </div>
+      </section>
+
+      <section class="coach" id="coach">
+        <div class="coach-identity">
+          <img src="logo.svg" alt="Get A Grip Fitness Lab logo" class="coach-logo">
+          <p>YOUR COACH &mdash; YOUR PARTNER</p>
+        </div>
+        <div class="coach-content">
+          <p class="eyebrow eyebrow-dark">THE PERSON BEHIND YOUR PROGRESS</p>
+          <h2>MEET DEEPUM<br><span>HALLOOMAN.</span></h2>
+          <p class="coach-intro">Train with a coach who understands both the science and the soul of getting stronger. Deepum is a comprehensive fitness coach and CrossFit Level 1 Coach, with a background in Tae Kwon Do and competitive sports.</p>
+          <p>Deepum specializes in powerlifting, Olympic weightlifting, resistance training, weight loss, strength, HYROX and hybrid performance. With certifications in body anatomy, nutrition and dietetics, and physiotherapeutic movement for injury rehabilitation, Deepum also adapts programs for pregnancy, injury and disability.</p>
+          <div class="coach-promise">
+            <span>NO GENERIC PROGRAMS.</span>
+            <p>Every rep, meal and progression is built around your body, your history and your goals. This is more than fitness&mdash;it's coaching for your health, strength and confidence.</p>
+          </div>
+          <a class="button button-orange" href="#book">Build your plan with Deepum <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
@@ -194,15 +208,14 @@
 
     <footer class="site-footer">
       <a class="brand footer-brand" href="#home" aria-label="Get A Grip Fitness Lab home">
-        <svg class="brand-mark" viewBox="0 0 56 56" aria-hidden="true">
-          <circle cx="28" cy="28" r="25" fill="#f4511e"/>
-          <circle cx="28" cy="28" r="21.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
-          <path d="M11 28h7m20 0h7M18 25v6m20-6v6M21 21h14v14H21z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M23 27h10m-5-5v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-        </svg>
+        <img class="brand-mark" src="logo.svg" alt="">
         <span class="brand-name">GET A GRIP <span>FITNESS LAB</span></span>
       </a>
       <p>TRAIN HARD. BE KIND. STAY YOU.</p>
+      <div class="footer-socials" aria-label="Social media">
+        <a href="https://www.instagram.com/getagrip_fitnesslab/" target="_blank" rel="noopener noreferrer" aria-label="Instagram, @getagrip_fitnesslab">Instagram <span>@getagrip_fitnesslab</span></a>
+        <a href="https://www.tiktok.com/@get.a.grip18" target="_blank" rel="noopener noreferrer" aria-label="TikTok, @get.a.grip18">TikTok <span>@get.a.grip18</span></a>
+      </div>
       <a class="footer-email" href="mailto:getagripfitnesslab@gmail.com">getagripfitnesslab@gmail.com</a>
       <span class="footer-copy">© <span id="year"></span> GET A GRIP | FITNESS LAB</span>
     </footer>
